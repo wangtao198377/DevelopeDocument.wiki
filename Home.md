@@ -26,3 +26,5 @@ https://stackoverflow.com/questions/4795515/any-good-advanced-guides-on-how-to-c
 下面文档的内容描述了如何从一个现成的工程生成一个archetype
 https://code.google.com/archive/p/jianwikis/wikis/HowToCreateMavenArchetypeFromProject.wiki
 
+基本内容： 在工程目录下运行 mvn archetype:create-from-project命令 然后会生成上面第一部分所述的目录结构，然后剩下的步骤雷同。
+
