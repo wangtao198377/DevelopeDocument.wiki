@@ -4,4 +4,5 @@
 生成archetype模板的官方指南
 
 https://maven.apache.org/guides/mini/guide-creating-archetypes.html
+https://stackoverflow.com/questions/4795515/any-good-advanced-guides-on-how-to-create-new-maven-archetypes
 
