@@ -28,3 +28,7 @@ https://code.google.com/archive/p/jianwikis/wikis/HowToCreateMavenArchetypeFromP
 
 基本内容： 在工程目录下运行 mvn archetype:create-from-project命令 然后会生成上面第一部分所述的目录结构，然后剩下的步骤雷同。
 
+https://dzone.com/articles/creating-a-custom-maven-archetype
+
+用maven输入是代入的变量值替代模板中变量的文档。
+
