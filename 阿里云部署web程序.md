@@ -15,3 +15,21 @@ systemd-analyze blame 分析各个进程启动所需要的时间
 systemctl is-enabled crond.service
 systemctl status firewalld.serivce
 stop start ...
+
+tar命令详解：
+http://man.linuxde.net/tar
+
+把指定的文件解压到指定目录
+tar xzf jdk-8u121-linux-x64.tar.gz -C /usr/java
+
+source命令也称为“点命令”，也就是一个点符号（.）。source命令通常用于重新执行刚修改的初始化文件，使之立即生效，而不必注销并重新登录。
+用法： 
+
+source filename 或 . filename
+例如  source /etc/profile
+
+本来打算在tomcat下启动一个web应用
+后来了解到了spring-boot， spring-boot内嵌tomcat， 开发部署简单很多，决定不安装tomcat，直接部署一个spring-boot程序。
+从git上下载打包。 所以需要安装 git maven。
+
+
