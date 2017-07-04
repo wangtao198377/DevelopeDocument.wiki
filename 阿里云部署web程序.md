@@ -30,6 +30,10 @@ source filename 或 . filename
 
 本来打算在tomcat下启动一个web应用
 后来了解到了spring-boot， spring-boot内嵌tomcat， 开发部署简单很多，决定不安装tomcat，直接部署一个spring-boot程序。
-从git上下载打包。 所以需要安装 git maven。
+从git上下载打包。 所以需要安装 git maven
+
+git maven部署完毕，但是问题是maven依赖的pom在阿里的环境和外界环境不一致。
+折中方案是在本机打包成war包后，上传到服务器，用java -jar命令运行。
+java -jar命令运行后，过一段时间java进程小时。 网上查询得知用 nohup java -jar命令运行。 避免类似问题。
 
 
